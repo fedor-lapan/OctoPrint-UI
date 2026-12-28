@@ -5,11 +5,16 @@ QMainWindow
 import sys
 
 app = QApplication(sys.argv)
-window = QMainWindow()
+
+class MyWindow(QMainWindow):
+    def mouseDoubleClickEvent(self, event, /) -> None:
+        print("Mouse was double clicked")
+
+
+window = MyWindow()
 window.setWindowTitle("Test of mouse events")
 window.show()
-def mouse_pressed(event):
-    print("Mouse was pressed")
-window.mouseDoubleClickEvent = mouse_pressed
+#window.mo
+#window.mouseDoubleClickEvent = mouse_pressed
 
 app.exec()
