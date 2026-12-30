@@ -15,4 +15,5 @@ def button_released():
 
 button.clicked.connect(button_pressed)
 button.released.connect(button_released)
+
 app.exec()

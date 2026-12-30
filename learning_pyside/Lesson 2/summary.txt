@@ -3,4 +3,4 @@ how signals and slot work
 the hierarchy of events
 reassigning the events and proper class output
 mouse event and their specialties.
-Next are the widgets, which i will cover and their wir eup with the code
+Next are the widgets, which I will cover and their wir eup with the code
